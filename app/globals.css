@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+button, input, select, textarea { font: inherit; }
+img { max-width: 100%; }
+::selection { color: white; background: #252622; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
